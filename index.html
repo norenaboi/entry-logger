@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Entry Logger</title>
+</head>
+<body style="">
+    <div class="container" style="height: auto; width: 500px;">
+        <h2>Entry Logger</h2>
+
+        <form id="entryForm" class="form-group">
+            <input type="text" id="main" placeholder="Enter main" required>
+            <input type="text" id="second" placeholder="Enter second">
+            <input type="text" id="third" placeholder="Enter third">
+            <button type="submit" class="btn-primary">Add Entry</button>
+        </form>
+        <div class="actions">
+            <button id="importBtn" class="btn-secondary">Import</button>
+            <button id="exportBtn" class="btn-secondary">Export JSON</button>
+        </div>
+        <div class="actions">
+            <button id="exportMainBtn" class="btn-secondary">Export main</button>
+            <button id="exportSecondBtn" class="btn-secondary">Export second</button>
+            <button id="exportThirdBtn" class="btn-secondary">Export third</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div id="entryList"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
